@@ -1135,7 +1135,7 @@ const SKILLS = [
   }
 
   sats.forEach((s, i) => {
-    s.el.addEventListener('pointerenter', () => load(i));
+    s.el.addEventListener('pointerenter', () => { if (!isTouch) load(i); });
     s.el.addEventListener('focus', () => load(i));
     s.el.addEventListener('click', () => load(i));
   });
@@ -1145,7 +1145,11 @@ const SKILLS = [
 
   load(0);
 
-  /* slow orbital drift, paused when the section is out of view */
+  /* Below 900px the CSS lays the satellites out as a flat rack, so the
+     orbital maths is both invisible and wasted work — skip it there. */
+  const orbitMQ = window.matchMedia('(max-width:900px)');
+  const isRack = () => orbitMQ.matches;
+
   if (!reduce){
     let vis = false, t0 = 0;
     if ('IntersectionObserver' in window){
@@ -1153,7 +1157,7 @@ const SKILLS = [
         .observe(orbit);
     } else vis = true;
     (function drift(now){
-      if (vis){
+      if (vis && !isRack() && !document.hidden){
         t0 = now * 0.00007;
         sats.forEach(s => {
           const a = s.ang + t0;
@@ -1165,6 +1169,17 @@ const SKILLS = [
       requestAnimationFrame(drift);
     })(0);
   }
+
+  /* returning to a wide viewport restores the orbit cleanly */
+  const onOrbitMQ = () => {
+    if (isRack()) return;
+    sats.forEach(s => {
+      s.el.style.left = s.x + '%'; s.el.style.top = s.y + '%';
+      s.el.style.transform = 'translate(-50%,-50%)';
+    });
+  };
+  if (orbitMQ.addEventListener) orbitMQ.addEventListener('change', onOrbitMQ);
+  else if (orbitMQ.addListener) orbitMQ.addListener(onOrbitMQ);
 })();
 
 /* ══════════════════════════════════════════════════════════
