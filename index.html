@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krish Kapadiya — Software Developer (Tech + Management)</title>
+<meta name="description" content="Krish Kapadiya — software developer and product analyst in Ahmedabad. Django, React, PostgreSQL, Docker. Websites, web apps, QA testing and product documentation. Available for freelance work.">
+<meta name="theme-color" content="#05070C">
+<meta property="og:title" content="Krish Kapadiya — Software Developer (Tech + Management)">
+<meta property="og:description" content="I write the requirements and I write the code. Procurement, logistics and dispatch systems.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ LOADER ══════════ -->
+<div class="loader" id="loader">
+  <div class="loader-in">
+    <div class="loader-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="loader-name mono">KRISH KAPADIYA</div>
+    <div class="loader-bar"><i id="loadFill"></i></div>
+    <div class="loader-stat mono" id="loadStat">INITIALISING SYSTEM</div>
+  </div>
+</div>
+
+<!-- ══════════ 3D LAYER ══════════ -->
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="gl"></canvas>
+  <div class="css-fallback" id="cssFallback"></div>
+  <div class="grain"></div>
+  <div class="vignette"></div>
+</div>
+
+<!-- node readout that follows the 3D hover -->
+<div class="nodetip" id="nodeTip" aria-hidden="true">
+  <b id="ntLabel"></b><span class="mono" id="ntSub"></span>
+</div>
+
+<!-- ══════════ CURSOR ══════════ -->
+<div class="cur-dot" id="curDot" aria-hidden="true"></div>
+<div class="cur-ring" id="curRing" aria-hidden="true"></div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="nav">
+  <a class="nav-id" href="#hero" data-scroll>
+    <span class="nav-orb" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="nav-name">KRISH</span>
+  </a>
+
+  <nav class="nav-links" id="navLinks" aria-label="Sections">
+    <a href="#now" data-scroll data-sec="now">About</a>
+    <a href="#work" data-scroll data-sec="work">Work</a>
+    <a href="#services" data-scroll data-sec="services">Services</a>
+    <a href="#skills" data-scroll data-sec="skills">Skills</a>
+    <a href="#contact" data-scroll data-sec="contact">Contact</a>
+    <i class="nav-ind" id="navInd" aria-hidden="true"></i>
+  </nav>
+
+  <div class="nav-act">
+    <button class="ico" id="themeBtn" aria-label="Switch colour theme" title="Switch theme">
+      <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+    </button>
+    <a class="cta cta-sm" href="#book" data-scroll data-magnet>Book a demo</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="#now" data-scroll>About</a>
+  <a href="#work" data-scroll>Work</a>
+  <a href="#services" data-scroll>Services</a>
+  <a href="#book" data-scroll>Book a call</a>
+  <a href="#skills" data-scroll>Skills</a>
+  <a href="#education" data-scroll>Education</a>
+  <a href="#contact" data-scroll>Contact</a>
+</div>
+
+<!-- section progress rail -->
+<div class="rail" id="rail" aria-hidden="true"></div>
+
+<main class="wrap">
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="hero" data-stage="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="avail" data-r="1"><span class="d"></span>Available for freelance projects</span>
+
+      <h1 class="hero-h1">
+        <span class="ln"><span>BUILDING</span></span>
+        <span class="ln"><span>DIGITAL <em>systems</em></span></span>
+        <span class="ln"><span>END&nbsp;TO&nbsp;END</span></span>
+      </h1>
+
+      <p class="hero-sub" data-r="5">I take systems from the first <em>conversation</em> to the deployed <b>product.</b></p>
+
+      <p class="hero-sum" data-r="6">I write the requirements and I write the code. Most of my work sits in procurement, logistics and
+        dispatch — operational domains where the hard part is understanding the process before you model it.
+        Django and React on the build side, specification and simulation on the product side.</p>
+
+      <div class="hero-acts" data-r="7">
+        <a class="cta cta-fill" href="#work" data-scroll data-magnet>
+          <span>View my work</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="cta" href="#book" data-scroll data-magnet>
+          <span>Let's work together</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats" data-r="8">
+        <div><b class="n" data-count="6">0</b><span class="k mono">Systems shipped</span></div>
+        <div><b class="n" data-count="50" data-suffix="+">0</b><span class="k mono">REST endpoints</span></div>
+        <div><b class="n" data-count="334" data-suffix="K+">0</b><span class="k mono">SKUs processed</span></div>
+        <div><b class="n" data-count="97.4" data-dec="1" data-suffix="%">0</b><span class="k mono">Dispatch sim accuracy</span></div>
+      </div>
+    </div>
+
+    <aside class="hero-side" data-r="9">
+      <figure class="portrait">
+        <!-- Replace assets/portrait.jpg with your own image, same aspect ratio -->
+        <img src="WhatsApp Image 2026-08-29 at 1.13.59 PM (1).jpeg" alt="Krish Kapadiya" width="620" height="800" loading="eager">
+        <figcaption>
+          <b>Krish Kapadiya</b>
+          <span class="mono">Ahmedabad, Gujarat · IST (UTC+5:30)</span>
+        </figcaption>
+      </figure>
+
+      <div class="lifecycle">
+        <div class="lc-head">
+          <span class="mono">DELIVERY LIFECYCLE</span>
+          <span class="lc-key mono"><i class="p"></i>PRODUCT<i class="e"></i>BUILD</span>
+        </div>
+        <ol class="lc-steps mono" id="lcSteps"></ol>
+        <div class="lc-tick mono" id="tick"></div>
+      </div>
+    </aside>
+  </div>
+
+  <a class="scroll-cue mono" href="#now" data-scroll data-r="10"><i></i>SCROLL</a>
+</section>
+
+<!-- ══════════ NOW ══════════ -->
+<section id="now" data-stage="now">
+  <header class="shead">
+    <div class="eyebrow mono"><b>01</b>Where I am now</div>
+    <h2 class="stitle">Two roles, two halves of the <em>same job</em>.</h2>
+    <p class="lede">One puts me in front of operations teams defining what should exist. The other puts me in the codebase building it.</p>
+  </header>
+
+  <div class="roles" id="roles">
+    <article class="role role-p" data-node="prod" tabindex="0">
+      <span class="role-rail" aria-hidden="true"></span>
+      <div class="role-tag mono">CURRENT · TECH + MANAGEMENT</div>
+      <h3>Veracity Supply Chain Ltd.</h3>
+      <div class="role-title">Software Developer Intern (Tech + Management)</div>
+      <p>A joint venture in the Adani and Riddhi Corporate Services ecosystem. I work across requirements, prototypes
+        and go-to-market for procurement and logistics platforms — ProcEaze, the Priority Allocation Engine and
+        EXIMVERSE. Site work runs out of ICD Tumb.</p>
+      <div class="role-chips mono"><span>ProcEaze</span><span>PAE</span><span>EXIMVERSE</span><span>ICD Tumb</span></div>
+    </article>
+
+    <article class="role role-e" data-node="eng" tabindex="0">
+      <span class="role-rail" aria-hidden="true"></span>
+      <div class="role-tag mono">CURRENT · ENGINEERING</div>
+      <h3>Brightforce Technologies</h3>
+      <div class="role-title">Software Developer Trainee</div>
+      <p>Django and DRF backends in production. Fifty-plus REST endpoints across a customer management system and a
+        mall directory platform, with JWT auth, OTP verification and Docker packaging.</p>
+      <div class="role-chips mono"><span>Django</span><span>DRF</span><span>JWT + OTP</span><span>Docker</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ WORK ══════════ -->
+<section id="work" data-stage="work">
+  <header class="shead">
+    <div class="eyebrow mono"><b>02</b>Selected work</div>
+    <h2 class="stitle">Six systems. Most of them handle <em>other people's money</em>.</h2>
+    <p class="lede">Filter by what you care about.</p>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filter projects">
+    <span class="filters-lb mono">QUERY</span>
+    <div class="filters-set" id="wtabs"></div>
+    <span class="filters-out mono" id="filterOut"></span>
+  </div>
+
+  <div class="projects" id="projList"></div>
+</section>
+
+<!-- ══════════ SERVICES ══════════ -->
+<section id="services" data-stage="services">
+  <header class="shead">
+    <div class="eyebrow mono p"><b>03</b>Freelance services</div>
+    <h2 class="stitle">I'm taking on <em>new projects</em>.</h2>
+    <p class="lede">Pick what you need and it fills in the booking form below. Websites built from scratch,
+      existing sites made faster and better, web apps, QA testing, and the documentation that keeps a build on track.</p>
+  </header>
+
+  <div class="modules" id="svcGrid"></div>
+
+  <div class="engage" id="engage"></div>
+</section>
+
+<!-- ══════════ BOOK ══════════ -->
+<section id="book" data-stage="book">
+  <header class="shead">
+    <div class="eyebrow mono p"><b>04</b>Book a demo or a call</div>
+    <h2 class="stitle">Tell me what you need, <em>pick a time</em>.</h2>
+    <p class="lede">Fill this in and it composes a complete brief. Send it on WhatsApp or by email — whichever you
+      prefer. No account, no newsletter, no follow-up sequence.</p>
+  </header>
+
+  <div class="console">
+    <div class="panel">
+      <div class="panel-top">
+        <span class="mono">PROJECT CONFIGURATION</span>
+        <span class="panel-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+
+      <div class="panel-body" id="formBody">
+        <div class="fld">
+          <label class="flabel mono">SERVICE <span class="req">*</span></label>
+          <div class="picks" id="picks"></div>
+          <div class="err" id="e_svc" role="alert">Pick at least one service.</div>
+        </div>
+
+        <div class="fgrid">
+          <div class="fld">
+            <label class="flabel mono" for="f_name">CLIENT <span class="req">*</span></label>
+            <input id="f_name" placeholder="Riya Sharma" autocomplete="name"
+              aria-describedby="e_name">
+            <div class="err" id="e_name" role="alert">Please tell me your name.</div>
+          </div>
+          <div class="fld">
+            <label class="flabel mono" for="f_company">COMPANY <span class="opt">optional</span></label>
+            <input id="f_company" placeholder="Northline Logistics" autocomplete="organization"
+              maxlength="80" aria-describedby="e_company">
+            <div class="err" id="e_company" role="alert"></div>
+          </div>
+        </div>
+
+        <div class="fgrid">
+          <div class="fld">
+            <label class="flabel mono" for="f_email">EMAIL <span class="req">*</span></label>
+            <input id="f_email" type="email" placeholder="riya@company.com" autocomplete="email"
+              inputmode="email" aria-describedby="e_email">
+            <div class="err" id="e_email" role="alert">Enter a valid email address.</div>
+          </div>
+          <div class="fld">
+            <label class="flabel mono" for="f_phone">PHONE / WHATSAPP</label>
+            <input id="f_phone" placeholder="+91 98250 11223" autocomplete="tel"
+              inputmode="tel" aria-describedby="e_phone">
+            <div class="err" id="e_phone" role="alert"></div>
+          </div>
+        </div>
+
+        <div class="fgrid">
+          <div class="fld">
+            <label class="flabel mono" for="f_date">CALL DATE <span class="req">*</span></label>
+            <input id="f_date" type="date" aria-describedby="e_date">
+            <div class="err" id="e_date" role="alert">Pick a date from today onwards.</div>
+          </div>
+          <div class="fld">
+            <label class="flabel mono" for="f_time">CALL TIME (IST)</label>
+            <select id="f_time">
+              <option>10:00 — 11:00</option><option>11:00 — 12:00</option><option>12:00 — 13:00</option>
+              <option selected>16:00 — 17:00</option><option>17:00 — 18:00</option>
+              <option>18:00 — 19:00</option><option>19:00 — 20:00</option><option>Any time, you pick</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fgrid">
+          <div class="fld">
+            <label class="flabel mono" for="f_budget">BUDGET</label>
+            <select id="f_budget">
+              <option>Not decided yet</option><option>Under ₹25,000</option><option>₹25,000 — ₹75,000</option>
+              <option>₹75,000 — ₹2,00,000</option><option>Above ₹2,00,000</option><option>Monthly retainer</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label class="flabel mono" for="f_when">TIMELINE</label>
+            <select id="f_when">
+              <option>As soon as possible</option><option selected>Within a month</option>
+              <option>One to three months</option><option>Just exploring</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fld">
+          <label class="flabel mono" for="f_msg">PROJECT BRIEF</label>
+          <textarea id="f_msg" rows="4" maxlength="1500" aria-describedby="e_msg msgHint"
+            placeholder="What exists today, what's broken, and what a good outcome looks like."></textarea>
+          <div class="err" id="e_msg" role="alert"></div>
+          <div class="hint" id="msgHint">
+            <span>If you already have a site, paste the link — I'll look before we talk.</span>
+            <span class="charcount mono" id="msgCount">0 / 1500</span>
+          </div>
+        </div>
+
+        <div class="panel-foot">
+          <span class="fnote">Nothing is stored on this page. It builds a message and hands it to WhatsApp or your email app.</span>
+          <div class="panel-btns">
+            <button class="cta cta-ghost" id="clearBtn" type="button"><span>Clear</span></button>
+            <button class="cta cta-eng" id="mailBtn" type="button" data-magnet>
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <span>Send by email</span>
+            </button>
+            <button class="cta cta-wa" id="waBtn" type="button" data-magnet>
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20l1.2-5.2A8.5 8.5 0 1121 11.5z"/></svg>
+              <span>Send on WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sent" id="sentBox">
+        <div class="sent-mark"><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 7"/></svg></div>
+        <h3>Brief handed over</h3>
+        <p id="sentMsg">Your message is ready in WhatsApp. If nothing opened, use the copy button below and send it any way you like.</p>
+        <div class="sent-btns">
+          <button class="cta cta-ghost" id="copyBtn" type="button"><span>Copy the message</span></button>
+          <button class="cta cta-fill" id="againBtn" type="button"><span>Back to the form</span></button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="readout">
+      <div class="readout-top">
+        <span class="dot" id="pvDot" aria-hidden="true"></span>
+        <b class="mono">LIVE BRIEF</b>
+        <span class="stream" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <pre id="pvText"></pre>
+      <div class="readout-foot mono" id="pvFoot">Fill the form and this updates as you type.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ══════════ SKILLS ══════════ -->
+<section id="skills" data-stage="skills">
+  <header class="shead">
+    <div class="eyebrow mono"><b>05</b>Toolkit</div>
+    <h2 class="stitle">What I <em>reach for</em>.</h2>
+    <p class="lede">Highlighted items are the ones I've shipped real work with, not just read about.</p>
+  </header>
+
+  <div class="eco">
+    <div class="orbit" id="orbit">
+      <div class="core" id="core">
+        <span class="mono">KRISH</span>
+        <b>TECH<br>STACK</b>
+        <span class="core-ring" aria-hidden="true"></span>
+        <span class="core-ring r2" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="eco-panel" id="ecoPanel">
+      <div class="eco-head">
+        <span class="mono" id="ecoKey">PRODUCT &amp; STRATEGY</span>
+        <span class="mono eco-count" id="ecoCount"></span>
+      </div>
+      <div class="eco-chips" id="ecoChips"></div>
+      <p class="eco-note mono" id="ecoNote">Hover a group in the ecosystem to load it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ EDUCATION ══════════ -->
+<section id="education" data-stage="education">
+  <header class="shead">
+    <div class="eyebrow mono"><b>06</b>Education</div>
+    <h2 class="stitle">Four semesters, <em>one direction</em>.</h2>
+  </header>
+
+  <div class="edu">
+    <div class="edu-copy">
+      <h3 class="edu-deg">B.E. Computer Engineering</h3>
+      <p class="edu-org">LJ Institute of Technology, Ahmedabad · LJ University</p>
+      <p class="edu-yrs mono">2023 — 2027 (EXPECTED)</p>
+
+      <div class="edu-extra">
+        <div class="eyebrow mono"><b>+</b>Also worth knowing</div>
+        <ul class="edu-list">
+          <li><span class="mono">01</span><span><b>Ingenious Hackathon</b> — 36 hours, IEEE AU at Ahmedabad University. Shipped a working Python and Django prototype with a team, against the clock.</span></li>
+          <li><span class="mono">02</span><span><b>Python and web development certifications</b> — fundamentals, done properly.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="spi" id="spi">
+      <div class="spi-head">
+        <span class="mono">SPI BY SEMESTER</span>
+        <span class="spi-delta mono">+1.35</span>
+      </div>
+      <div class="spi-deck" id="spiDeck"></div>
+      <p class="spi-note">+1.35 across four semesters. The slope matters more than the number.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT ══════════ -->
+<section id="contact" data-stage="contact">
+  <div class="contact-in">
+    <div class="eyebrow mono p" style="justify-content:center"><b>07</b>Contact</div>
+
+    <h2 class="big">
+      <span class="ln"><span>LET'S BUILD</span></span>
+      <span class="ln"><span>SOMETHING</span></span>
+      <span class="ln"><span><em>useful.</em></span></span>
+    </h2>
+
+    <p class="lede center">Got something that needs specifying, building, or both? Freelance projects, contract work,
+      or a full-time role. Remote or Ahmedabad. I read every message.</p>
+
+    <a class="cta cta-fill cta-lg" href="#book" data-scroll data-magnet>
+      <span>Start a project</span>
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <div class="links">
+      <a href="mailto:kapadiyakrish608@gmail.com" data-magnet>
+        <b class="mono">EMAIL</b><span>kapadiyakrish608@gmail.com</span></a>
+      <a href="tel:+919104262050" data-magnet>
+        <b class="mono">PHONE</b><span>+91 91042 62050</span></a>
+      <a href="https://wa.me/919104262050" target="_blank" rel="noopener" data-magnet>
+        <b class="mono">WHATSAPP</b><span>Message me</span></a>
+      <a href="https://github.com/kapadiya12" target="_blank" rel="noopener" data-magnet>
+        <b class="mono">GITHUB</b><span>kapadiya12</span></a>
+      <a href="https://linkedin.com/in/krish-kapadiya-b0a48a335" target="_blank" rel="noopener" data-magnet>
+        <b class="mono">LINKEDIN</b><span>krish-kapadiya</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Krish Kapadiya · Software Developer (Tech + Management)</span>
+  <span class="mono">AHMEDABAD, GUJARAT · AVAILABLE FOR FREELANCE</span>
+</footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
