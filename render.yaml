@@ -1,0 +1,16 @@
+# Render Blueprint: deploys this folder as a static site (no build step).
+# Render dashboard → New → Blueprint → pick this repo.
+services:
+  - type: web
+    runtime: static
+    name: krish-kapadiya
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /llms.txt
+        name: Content-Type
+        value: text/plain; charset=utf-8
