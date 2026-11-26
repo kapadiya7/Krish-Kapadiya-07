@@ -806,3 +806,26 @@ h1,h2,h3,h4,p,li,label,.lede,.proj-d{overflow-wrap:break-word}
   .hero{min-height:auto;padding-top:calc(var(--nav-h) + 24px);padding-bottom:40px}
   .scroll-cue{display:none}
 }
+
+/* ---- FAQ (also the source text for the FAQPage structured data) ---- */
+.faq{display:flex;flex-direction:column;gap:10px;max-width:900px}
+.faq-i{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .3s var(--ease)}
+.faq-i:hover,.faq-i[open]{border-color:var(--line-2)}
+.faq-i summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;
+  gap:18px;padding:20px 22px}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary::after{content:'+';flex:none;font-family:'JetBrains Mono',monospace;font-size:18px;
+  color:var(--cyan);transition:transform .3s var(--ease)}
+.faq-i[open] summary::after{transform:rotate(45deg)}
+.faq-i summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:var(--r)}
+.faq-i h3{font-family:'Space Grotesk',sans-serif;font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.faq-i p{color:var(--body);font-size:15px;line-height:1.7;padding:0 22px 22px;max-width:760px}
+@media (max-width:640px){
+  .faq-i summary{padding:16px 18px}
+  .faq-i h3{font-size:15.5px}
+  .faq-i p{padding:0 18px 18px;font-size:14.5px}
+}
+
+/* ---- 7. screen-reader-only text (used for the name in the hero H1) ---- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

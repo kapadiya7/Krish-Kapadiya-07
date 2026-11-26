@@ -1,0 +1,53 @@
+# Krish Kapadiya
+
+> Krish Kapadiya is a software developer and product analyst in Ahmedabad, Gujarat, India. He builds Django, React and PostgreSQL systems for procurement and logistics, writes the BRDs and SRS documents behind them, and takes freelance website, web app, API and QA projects. Also spelled "Krish Kapadia".
+
+- Website: https://krish-kapadiya-07.vercel.app/
+- Location: Ahmedabad, Gujarat, India (IST, UTC+5:30). Works remotely with clients anywhere.
+- Email: kapadiyakrish608@gmail.com
+- Phone / WhatsApp: +91 91042 62050
+- GitHub: https://github.com/kapadiya12
+- LinkedIn: https://linkedin.com/in/krish-kapadiya-b0a48a335
+- Status: available for freelance projects, contract work and full-time roles
+
+## Current roles
+
+- **Software Developer Intern (Tech + Management), Veracity Supply Chain Ltd.** (2025 to present). A joint venture in the Adani and Riddhi Corporate Services ecosystem. Requirements, prototypes and go-to-market for the procurement and logistics platforms ProcEaze, the Priority Allocation Engine and EXIMVERSE. Site work at ICD Tumb.
+- **Software Developer Trainee, Brightforce Technologies** (Dec 2025 to present). Django and Django REST Framework backends in production: 50+ REST endpoints across a customer management system and a mall directory platform, with JWT auth, OTP verification and Docker packaging.
+
+## Selected work
+
+- **Priority Allocation Engine (PAE)**: truck dispatch allocation for ICD Tumb. FIFO queueing, delivery-order-expiry priority tiers and an earnings-fairness layer, with live GPS from FleetX. A simulation on historical LR dispatch records found a 71.8% conflict rate in the manual process and showed 97.4% destination accuracy for the engine. Stack: React 18, Vite, Node.js, PostgreSQL, Prisma, RBAC.
+- **ProcEaze**: B2B procurement platform (formerly RProc) covering catalogue, cart, ARC utilisation, auction portal and an AI price negotiator. Data pipeline over 334,000+ SKUs with GST slab logic. Full BRDs for the Seller and KAM portals.
+- **EXIMVERSE**: freight and container booking platform for export-import operators, with a multi-step booking flow, CHA onboarding portal and commodity-certificate matrix.
+- **Customer Management System**: Django REST backend with 20+ endpoints, JWT authentication, OTP verification, password reset and Docker packaging.
+- **Digital Mall Directory System**: SVG store maps with real-time highlighting and 15+ REST APIs on Django.
+- **T20 World Cup Analytics Platform**: Django REST APIs, a React frontend, Pandas and NumPy pipelines, and a normalised MySQL schema.
+
+## Freelance services
+
+- Website from scratch: business sites, portfolios, landing pages and product sites, with responsive design, SEO basics, contact forms and deployment
+- Website enhancement: performance audits, redesigns, mobile fixes, new features and accessibility
+- Web apps and dashboards: admin panels, internal tools, booking systems and RBAC dashboards in React on Django or Node
+- Backend and API development: Django, DRF, JWT/OTP auth, PostgreSQL and Postman documentation
+- QA testing: functional QA, API testing, bug tracking and regression sheets
+- Product documentation: BRD, SRS, GTM strategy, TAM/SAM/SOM and competitive analysis
+- Data and scraping: Python, Pandas, BeautifulSoup and ETL
+
+Engagements are fixed-price, monthly retainer or hourly consulting. Rates depend on scope; project budgets start under ₹25,000.
+
+## Skills
+
+- Languages: Python, JavaScript, Java
+- Backend: Django, Django REST Framework, RESTful API design, JWT authentication, OTP verification, Node.js, Express.js, OOP, SOLID
+- Frontend: React.js, React 18 with Vite, HTML5, CSS3, Tailwind CSS, Bootstrap
+- Databases: PostgreSQL, MySQL, SQLite, Django ORM, Prisma, MongoDB
+- DevOps and tools: Docker, docker-compose, Postman, Git, GitHub, Linux (Ubuntu), CI/CD
+- Data: Pandas, NumPy, Matplotlib, BeautifulSoup, web scraping, Scikit-Learn
+- Product: BRD, SRS, GTM strategy, market sizing, requirement workshops, pitch decks, QA
+- Domain: procurement, freight and container booking, truck dispatch, CHA workflows, GST logic
+
+## Education
+
+- B.E. Computer Engineering, LJ Institute of Technology, LJ University, Ahmedabad (2023 to 2027, expected). SPI rose from 7.54 to 8.89 over four semesters.
+- Ingenious Hackathon (36 hours, IEEE AU at Ahmedabad University): shipped a working Python and Django prototype with a team.

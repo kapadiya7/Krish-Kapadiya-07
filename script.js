@@ -274,6 +274,7 @@ function buildScene(){
     book:     { camX:-70, camY:-58, camZ:730, rotX:-0.12, rotY:3.2,   scale:0.78, converge:0,   spin:0.5, edgeOp:0.14 },
     skills:   { camX:0,   camY:0,   camZ:560, rotX:0.05,  rotY:4.1,   scale:0.95, converge:0.35,spin:1.5, edgeOp:0.34 },
     education:{ camX:150, camY:-40, camZ:660, rotX:-0.24, rotY:4.9,   scale:0.88, converge:0.1, spin:0.7, edgeOp:0.2  },
+    faq:      { camX:-120,camY:30,  camZ:620, rotX:0.1,   rotY:5.4,   scale:0.9,  converge:0.5, spin:0.6, edgeOp:0.3  },
     contact:  { camX:0,   camY:0,   camZ:340, rotX:0,     rotY:5.9,   scale:1.16, converge:1,   spin:0.45,edgeOp:0.5  }
   };
   function setStage(name){
